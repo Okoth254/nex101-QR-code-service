@@ -7,7 +7,7 @@ WORKDIR /app
 COPY package.json package-lock.json* ./
 RUN npm config set registry https://registry.npmjs.org/ --global
 # RUN npm ci
-RUN --network=host npm ci
+RUN npm ci
 
 # Copy the rest of the project files
 COPY . .
